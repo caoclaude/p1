@@ -1,0 +1,32 @@
+skills:
+  - name: engineering-standards
+    path: .myteam/skills/engineering-standards/SKILL.md
+    version: 1.0.0
+    last_validated: "2026-03-01"
+    targets: []
+    tags: [standards, linting, testing, commits, security, documentation]
+    status: active
+
+  - name: message-protocol
+    path: .myteam/skills/message-protocol/SKILL.md
+    version: 1.0.0
+    last_validated: "2026-03-01"
+    targets: []
+    tags: [orchestration, communication, protocol]
+    status: active
+
+  - name: dod-checklist
+    path: .myteam/skills/dod-checklist/SKILL.md
+    version: 1.0.0
+    last_validated: "2026-03-01"
+    targets: []
+    tags: [quality, dod, sign-off, checklist]
+    status: active
+
+  - name: adr-format
+    path: .myteam/skills/adr-format/SKILL.md
+    version: 1.0.0
+    last_validated: "2026-03-01"
+    targets: []
+    tags: [architecture, adr, documentation]
+    status: active
